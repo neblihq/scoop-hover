@@ -1,12 +1,12 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Drone relay CLI for Nebli",
   "homepage": "https://nebli.ai",
   "license": "Proprietary",
   "architecture": {
     "64bit": {
-      "url": "https://downloads.nebli.ai/cli/versions/v1.6.0/nebli-windows-amd64.zip",
-      "hash": "2f49aef7f7fd87263d18b8ef3414869acc7c72e294fa664d6e4538b62809ecfd",
+      "url": "https://downloads.nebli.ai/cli/versions/v1.7.0/nebli-windows-amd64.zip",
+      "hash": "3e3d1363ed79dc2aa450be2a9eaebdff88bab21759016c0e26b21c26c4f03426",
       "bin": "nebli.exe"
     }
   }
